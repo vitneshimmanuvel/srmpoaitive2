@@ -219,7 +219,7 @@ const MasterBoard: React.FC = () => {
         <div className="xl:col-span-2 bg-white border-2 border-slate-200 rounded-[3rem] p-10 shadow-xl flex flex-col">
           <div className="flex items-center gap-3 mb-8">
               <ShieldCheck size={28} className="text-indigo-600" />
-              <h5 className="font-black text-slate-900 uppercase tracking-widest text-lg">Approval Hierarchy</h5>
+              <h5 className="font-black text-slate-900 uppercase tracking-widest text-lg">--Approval Hierarchy</h5>
           </div>
           <div className="flex-1 space-y-5 overflow-auto max-h-[600px] pr-4 custom-scrollbar">
             {APPROVAL_MATRIX.map((a, i) => (
